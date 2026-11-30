@@ -1,3 +1,5 @@
+> **Moved.** This package now lives in [mirafive/sdk-js](https://github.com/mirafive/sdk-js/tree/main/packages/next). This repository is archived: open issues and pull requests there.
+
 # @mirafive/next
 
 MIRA FIVE for Next.js (App Router and Pages Router): consent-aware analytics in the browser and
